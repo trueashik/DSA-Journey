@@ -10,10 +10,10 @@
 
 class Solution {
 public:
-    int checker(vector<int>& piles, int k){
-        int t = 0;
+    long long checker(vector<int>& piles, int k){
+        long long t = 0;
         for(int i : piles){
-            t+= (i+k-1) / k;
+            t+= (1LL*i+k-1) / k;
         }
         return t;
     }
