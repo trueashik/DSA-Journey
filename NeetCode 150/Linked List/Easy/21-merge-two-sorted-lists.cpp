@@ -3,7 +3,7 @@
 // Difficulty: Easy
 // Topics: Linked List, Recursion
 // Runtime: 0 ms (Beats 100.0%)
-// Memory: 19.3 MB (Beats 78.3%)
+// Memory: 19.5 MB (Beats 21.2%)
 // Submitted: Dec 31, 2026
 // Link: https://leetcode.com/problems/merge-two-sorted-lists/
 // ═══════════════════════════════════════════════════════
@@ -21,10 +21,10 @@
 class Solution {
 public:
     ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
-        ListNode* dummy = new ListNode();
+        ListNode dummy;
         ListNode* curr1 = list1;
         ListNode* curr2 = list2;
-        ListNode* prev = dummy;
+        ListNode* prev = &dummy;
 
         while(curr1 && curr2){
             if(curr1->val >= curr2->val){
@@ -40,7 +40,7 @@ public:
             prev->next = curr2;
         }else prev->next = curr1;
 
-        return dummy->next;
+        return dummy.next;
 
         
     }
